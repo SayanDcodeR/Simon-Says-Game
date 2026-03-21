@@ -1,43 +1,39 @@
-🎮 Simon Says Game
+Simon Says Game
 
-A fun and interactive browser-based Simon Says memory game built using HTML, CSS, and JavaScript. Test your memory by repeating the sequence of colors as it grows with each level.
+A browser-based memory game built using HTML, CSS, and JavaScript. The application challenges users to remember and repeat an increasingly complex sequence of colors, improving memory and concentration.
 
-🚀 Features
-🎯 Increasing difficulty with each level
-🎨 Visual feedback with button animations
-⚡ Real-time user input validation
-🔁 Restart functionality on game over
-🧠 Improves memory and concentration
-🛠️ Tech Stack
-HTML5 – Structure of the game
-CSS3 – Styling and animations
-JavaScript (Vanilla JS) – Game logic and interactivity
-🎮 How to Play
+Features
+Progressive difficulty with each level
+Visual feedback through button animations
+Real-time validation of user input
+Automatic game reset on incorrect input
+Simple and intuitive user interface
+Tech Stack
+HTML5 – Structure of the application
+CSS3 – Styling and visual effects
+JavaScript – Core game logic and interactivity
+How to Play
 Press any key to start the game
-Watch the sequence of flashing colors
+Observe the sequence of highlighted colors
 Repeat the sequence by clicking the buttons
-The sequence grows longer with each level
-If you click the wrong button → Game Over 😢
-📂 Project Structure
-📁 Simon-Says-Game
-│── index.html   # Game structure
-│── style.css    # Styling and animations
-│── app.js       # Game logic
-│── README.md    # Project documentation
-🧠 Game Logic Overview
-The game generates a random color sequence
-User inputs are stored and compared step-by-step
-If correct → next level
-If incorrect → game resets
-▶️ Run Locally
-Download or clone the repository
-Open index.html in your browser
-Start playing 🎉
-📌 Future Improvements
-🔊 Add sound effects
-📱 Make it fully mobile responsive
-🏆 Add leaderboard / high score tracking
-🎨 Improve UI/UX with animations
-🙌 Acknowledgment
+The sequence increases in length with each level
+The game ends if an incorrect input is made
+Project Structure
+Simon-Says-Game/
+│── index.html
+│── style.css
+│── app.js
+│── README.md
+Game Logic Overview
 
-Inspired by the classic Simon Says memory game.
+The application generates a random sequence of colors stored internally. User inputs are recorded and compared with the generated sequence step-by-step. If the input matches, the game progresses to the next level; otherwise, the game resets.
+
+Running the Project
+Clone or download the repository
+Open index.html in any modern web browser
+Start the game
+Future Enhancements
+Add sound effects for better feedback
+Implement responsive design for mobile devices
+Introduce a scoring system or leaderboard
+Improve UI/UX with advanced animations
