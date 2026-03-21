@@ -1,2 +1,2 @@
 # Simon-Says-Game
-Let's play simon says!
+Let's play simon says
